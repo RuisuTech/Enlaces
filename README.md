@@ -12,7 +12,7 @@ El nombre nace de esa misma metáfora: cada enlace es un rincón del cuarto. Ori
 - **Luz que sigue al cursor**: halo azul tenue con interpolación suave (`useLamp`); se apaga en dispositivos táctiles y con `prefers-reduced-motion`.
 - **Superficie de vidrio**: tarjeta translúcida con `backdrop-filter`, borde de 1px y realce azul al hover.
 - **Tipografía editorial**: Cormorant Garamond para títulos, Plus Jakarta Sans para lectura y JetBrains Mono para índices, etiquetas, metadatos y botones.
-- **Enlaces con feedback**: filas con índice numérico, subrayado animado y flecha `↗`; los enlaces pendientes muestran la etiqueta `Pronto`.
+- **Enlaces con feedback**: filas con índice numérico, subrayado animado y flecha `↗`.
 - **Copiar enlace**: botón pill con confirmación en vivo (`aria-live`) y respaldo para navegadores sin Clipboard API.
 - **Mobile-first y accesible**: desde 320px sin scroll horizontal, foco visible azul, textos alternativos y objetivos táctiles cómodos.
 - **Una sola lógica de marca**: paleta noche/tinta/azul y tres voces tipográficas, sin colores extra.
