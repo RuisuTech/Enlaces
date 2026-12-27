@@ -1,10 +1,10 @@
-# Ruisu Enlaces — Perfil de enlaces sociales
+# Cuarto de Enlaces — Perfil de enlaces sociales
 
 ## Descripción
 
 Tarjeta de enlaces personales de **Jose Luis Guzman** con la piel visual del sistema de diseño de [RuisuTech](https://kit.ruisu.tech), portado de [ruisu.tech](https://ruisu.tech): un cuarto oscuro, una luz azul que persigue al cursor y superficies de vidrio con bordes de 1px.
 
-Originalmente inspirado en el desafío *Social links profile* de [Frontend Mentor](https://www.frontendmentor.io), el proyecto evolucionó a una pieza propia del ecosistema: mismo propósito (reunir los enlaces en un solo lugar), estética editorial nocturna.
+El nombre nace de esa misma metáfora: cada enlace es un rincón del cuarto. Originalmente inspirado en el desafío *Social links profile* de [Frontend Mentor](https://www.frontendmentor.io), el proyecto evolucionó a una pieza propia del ecosistema: mismo propósito (reunir los enlaces en un solo lugar), estética editorial nocturna.
 
 ## Características
 
@@ -79,6 +79,20 @@ src/
 - Navegación completa por teclado con `:focus-visible` azul de 2px y offset de 4px.
 - `prefers-reduced-motion` desactiva animaciones, transiciones y la luz del cursor.
 - Sin dependencias de UI ni librerías de animación: solo React y CSS.
+
+## Despliegue y subdominio
+
+Subdominio recomendado: **`cuarto.ruisu.tech`** (corto y alineado con el nombre). Si prefieres que sea descriptivo, `enlaces.ruisu.tech` funciona como alias.
+
+1. Publica el build (`dist/`) en Vercel, Netlify o Cloudflare Pages.
+2. En el panel del hosting, agrega `cuarto.ruisu.tech` como dominio personalizado.
+3. En el DNS de `ruisu.tech`, crea un registro `CNAME`:
+
+```
+cuarto   CNAME   <destino-que-indique-tu-hosting>
+```
+
+4. Espera la propagación y la emisión del certificado TLS (automática en los tres hostings).
 
 ## Enlaces
 
