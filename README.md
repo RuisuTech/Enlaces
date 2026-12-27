@@ -1,7 +1,5 @@
 # Ruisu Enlaces — Perfil de enlaces sociales
 
-![Vista previa del proyecto](./public/Social-Captura.png)
-
 ## Descripción
 
 Tarjeta de enlaces personales de **Jose Luis Guzman** con la piel visual del sistema de diseño de [RuisuTech](https://kit.ruisu.tech), portado de [ruisu.tech](https://ruisu.tech): un cuarto oscuro, una luz azul que persigue al cursor y superficies de vidrio con bordes de 1px.
