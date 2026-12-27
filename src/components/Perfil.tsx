@@ -9,22 +9,18 @@ interface Props {
 
 const Perfil: React.FC<Props> = (props) => {
   return (
-    <>
+    <div className="flex flex-col items-center text-center">
       <img
-        className="w-24 md:w-32 h-auto rounded-full border-2 border-ocean-border"
+        className="profile-photo"
         src={props.img}
-        alt="Perfil"
+        alt={props.name}
+        width={84}
+        height={84}
       />
-      <p className="mt-3 text-xl md:text-2xl font-bold text-white">
-        {props.name}
-      </p>
-      <p className="mt-1 text-sm md:text-base text-ocean-cyan">
-        {props.ciudad}
-      </p>
-      <p className="my-3 text-xs md:text-sm text-ocean-muted">
-        {props.descripcion}
-      </p>
-    </>
+      <h1 className="profile-name">{props.name}</h1>
+      <p className="profile-loc">{props.ciudad}</p>
+      <p className="profile-desc">{props.descripcion}</p>
+    </div>
   );
 };
 
